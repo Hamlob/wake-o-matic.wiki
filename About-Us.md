@@ -9,7 +9,7 @@ Wake-o-Matic is project born out of a coursework assignment at the School of Eng
 The open-ended assignment brief is to develop a real-time solution to a problem, which lead us to address a problem that has affected the entire team at some point.
 
 ## Founders
-* [Charlie Cameron](github.com/Jenibluere)
-* [Gabriel Dzharadat](github.com/GJaradat)
-* [Peter Konecny](github.com/Hamlob)
-* [Ying Wang](github.com/MrMeerkat)
+* [Charlie Cameron](https://github.com/Jenibluere)
+* [Gabriel Dzharadat](https://github.com/GJaradat)
+* [Peter Konecny](https://github.com/Hamlob)
+* [Ying Wang](https://github.com/MrMeerkat)

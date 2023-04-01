@@ -3,7 +3,7 @@ Driving while drowsy is a danger that all of us are aware of, however most of us
 
 Of course, this project won't fix all the problems, but we aim to provide a tool to help drivers understand their limits _before_ an accident occurs. Besides, who better to try to find a solution than a bunch of sleepy, final-year engineering students!
 
-## Why are you doing this?
+## Why are we doing this?
 Wake-o-Matic is project born out of a coursework assignment at the School of Engineering, University of Glasgow. 
 
 The open-ended assignment brief is to develop a real-time solution to a problem, which lead us to address a problem that has affected the entire team at some point.

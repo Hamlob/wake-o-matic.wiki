@@ -13,3 +13,6 @@ The open-ended assignment brief is to develop a real-time solution to a problem,
 * [Gabriel Dzharadat](https://github.com/GJaradat)
 * [Peter Konecny](https://github.com/Hamlob)
 * [Ying Wang](https://github.com/MrMeerkat)
+
+## Follow Us!
+[Check out our Linktree](https://linktr.ee/wakeomatic) for all of our socials - give us a follow!
